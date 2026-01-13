@@ -1,0 +1,19 @@
+source $(pwd)/*conf
+
+source $1/recipe.conf 
+
+wget -P $(pwd)/src/ $PSRC_URL
+
+cd src/
+
+tar -xvf *xz
+
+cd $1*/
+
+$CONF
+
+$COMPILATION
+
+cd ../
+
+#rm -rf src
